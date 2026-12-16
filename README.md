@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**runteqmomo69a/runteqmomo69a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">モモ's GitHub</h1>
 
-Here are some ideas to get you started:
+## 🍑 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- プログラミングスクール「RUNTEQ」卒業
+- Webエンジニアへの転職を目指して学習中
+- Ruby / Ruby on Railsを中心にWebアプリを個人開発
+
+---
+
+## 💻 My App
+
+### ごはん会議
+
+[![ごはん会議](https://raw.githubusercontent.com/runteqmomo69a/gohan_kaigi/main/app/assets/images/ogp.png)](https://gohankaigi.com)
+
+複数人での食事会や飲み会などで、候補店や参加者の希望を
+一つのページにまとめ、スムーズなお店選びを支援するWebアプリです。
+
+自身が幹事を務める際に、候補店や参加者の意見を
+まとめることに負担を感じた経験から開発しました。
+
+**アプリURL：** https://gohankaigi.com
+
+**GitHub URL：** https://github.com/runteqmomo69a/gohan_kaigi
+
+**使用技術：** Ruby / Ruby on Rails / JavaScript / PostgreSQL / Tailwind CSS / daisyUI / Hotwire / Devise / Docker / Render / Cloudflare
+
+---
+
+## 🧩 Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ruby,rails,html,css,js,tailwind,postgres,docker,git,github,vscode" />
+</div>
