@@ -31,8 +31,6 @@
 
 ## 🛠️ Learning & Skills
 
-学習・個人開発で使用した技術やツール
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ruby,rails,html,css,js,tailwind,postgres,docker,git,github,vscode" />
 </div>
